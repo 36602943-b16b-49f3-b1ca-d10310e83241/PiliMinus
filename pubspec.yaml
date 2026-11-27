@@ -42,10 +42,7 @@ dependencies:
       url: https://github.com/bggRGjQaUbCoE/audio_service.git
       path: audio_service
       ref: dev
-  audio_service_mpris:
-    git:
-      url: https://github.com/Tobiichi-Origuchi/audio-service-mpris.git
-      ref: piliplus
+  audio_service_mpris: 1.0.0-beta.4
   audio_session:
     git:
       url: https://github.com/bggRGjQaUbCoE/audio_session.git
@@ -143,7 +140,7 @@ dependencies:
     git:
       url: https://github.com/bggRGjQaUbCoE/flutter_native_device_orientation.git
       ref: master
-  nm: ^0.5.0
+  nm: ^0.6.0
   package_info_plus: ^10.1.0
   path: ^1.9.1
   path_provider: ^2.1.5
@@ -180,6 +177,7 @@ dependencies:
   window_manager: ^0.6.0
 
 dependency_overrides:
+  upower: 0.8.0
   flutter_inappwebview_android:
     git:
       url: https://github.com/bggRGjQaUbCoE/flutter_inappwebview.git

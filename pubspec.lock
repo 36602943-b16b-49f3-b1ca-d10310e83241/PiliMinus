@@ -109,12 +109,11 @@ packages:
   audio_service_mpris:
     dependency: "direct main"
     description:
-      path: "."
-      ref: piliplus
-      resolved-ref: "9a60ad52c7102c82dc919bfd082f17fd8e7b62d7"
-      url: "https://github.com/Tobiichi-Origuchi/audio-service-mpris.git"
-    source: git
-    version: "1.0.0-beta.3"
+      name: audio_service_mpris
+      sha256: a8cff4304f5ebf54740fd850ab0e9c3529b1b829e1ffb5d0ee013ba1992ed115
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.0-beta.4"
   audio_service_platform_interface:
     dependency: transitive
     description:
@@ -333,10 +332,10 @@ packages:
     dependency: "direct main"
     description:
       name: connectivity_plus
-      sha256: "762c99f890ca8bf87f7337236f99edd42793843bc6c3631da294a76653a54bd0"
+      sha256: d7749fd36d8b404a4935612b94eca7c3ce3705377ab678e24ff2a4301436f741
       url: "https://pub.dev"
     source: hosted
-    version: "7.3.1"
+    version: "7.3.2"
   connectivity_plus_platform_interface:
     dependency: transitive
     description:
@@ -405,10 +404,10 @@ packages:
     dependency: transitive
     description:
       name: dbus
-      sha256: a48d5da28e89bd02196e80d81ed8d7954923d00a0f4a68cc20b575038f023383
+      sha256: fe6b46eae35441227e9e750656d06a4f40c230fe96e4390da7d7ebc69a60f0b3
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.15"
+    version: "0.8.1"
   device_info_plus:
     dependency: "direct main"
     description:
@@ -1298,10 +1297,10 @@ packages:
     dependency: "direct main"
     description:
       name: nm
-      sha256: "2c9aae4127bdc8993206464fcc063611e0e36e72018696cd9631023a31b24254"
+      sha256: "2ae480aa3379716b8bb58dfebb168e2919394c92b629efaaa0baaa5d140786e6"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.0"
+    version: "0.6.0"
   objective_c:
     dependency: transitive
     description:
@@ -1782,13 +1781,13 @@ packages:
     source: hosted
     version: "2.3.1"
   upower:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
       name: upower
-      sha256: cf042403154751180affa1d15614db7fa50234bc2373cd21c3db666c38543ebf
+      sha256: "229224ca060aaa6984a01808ce071112f2bd85826eda6d0b8360c9ae3db189ee"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.0"
+    version: "0.8.0"
   url_launcher:
     dependency: "direct main"
     description:
@@ -1905,10 +1904,10 @@ packages:
     dependency: "direct main"
     description:
       name: wakelock_plus
-      sha256: "22b3e7e937721de70e63c85e7139f4ac781dc22863b9262431a53ac030eb074b"
+      sha256: "39a1d99085cf3190d41305bca05f0c0d77522f355f7f99bb648ee231192d9d68"
       url: "https://pub.dev"
     source: hosted
-    version: "1.8.0"
+    version: "1.8.2"
   wakelock_plus_platform_interface:
     dependency: transitive
     description:
